@@ -5,7 +5,44 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ahmed Mohsen — Senior Software Engineer</title>
   <meta name="description" content="Ahmed Mohsen, Senior Software Engineer in Cairo, Egypt. Java, Spring Boot, microservices, AWS and Angular.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232f5d50'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='white' font-family='Georgia,serif'>A</text></svg>">
+  <link rel="canonical" href="https://mohsen.online/">
+  <meta name="theme-color" content="#2f5d50">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://mohsen.online/">
+  <meta property="og:site_name" content="Ahmed Mohsen">
+  <meta property="og:title" content="Ahmed Mohsen — Senior Software Engineer">
+  <meta property="og:description" content="Senior Software Engineer in Cairo, Egypt. Java, Spring Boot, microservices, AWS and Angular.">
+  <meta property="og:image" content="https://mohsen.online/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ahmed Mohsen, Senior Software Engineer, mohsen.online">
+  <meta property="profile:first_name" content="Ahmed">
+  <meta property="profile:last_name" content="Mohsen">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmed Mohsen",
+    "url": "https://mohsen.online/",
+    "image": "https://mohsen.online/assets/og-image.png",
+    "jobTitle": "Senior Software Engineer",
+    "worksFor": { "@type": "Organization", "name": "Pixelogic Media" },
+    "address": { "@type": "PostalAddress", "addressLocality": "6th of October City", "addressRegion": "Giza", "addressCountry": "EG" },
+    "email": "mailto:ahmed@mohsen.online",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Higher Institute of Engineering, 6th of October City" },
+    "knowsAbout": ["Java", "Spring Boot", "Microservices", "REST APIs", "AWS", "Amazon SQS", "Apache Kafka", "Angular"],
+    "knowsLanguage": ["ar", "en"],
+    "sameAs": ["https://www.linkedin.com/in/ahmed-mohsen92/", "https://github.com/mohsen92"]
+  }
+  </script>
   <style>
     :root {
       --bg: #f7f5f0;
@@ -106,6 +143,26 @@
       header.hero { padding-top: 56px; }
       .timeline li { grid-template-columns: 1fr; gap: 2px; }
       .timeline .when { white-space: normal; }
+    }
+    @media print {
+      :root { --bg: #fff; --surface: #fff; --text: #000; --muted: #444; --line: #ccc; --accent: #2f5d50; --accent-soft: #fff; }
+      @page { margin: 14mm 16mm; }
+      body { font-size: 11pt; line-height: 1.45; }
+      nav, .hero .actions, .avatar, footer { display: none; }
+      header.hero { padding: 0 0 12px; }
+      h1 { font-size: 26pt; margin-bottom: 4px; }
+      .tagline { font-size: 13pt; max-width: none; }
+      .location { margin-bottom: 0; }
+      section { padding: 12px 0; break-inside: auto; }
+      h2 { margin-bottom: 8px; }
+      h3 { margin: 12px 0 6px; }
+      h2, h3 { break-after: avoid; }
+      .plain, .tags { break-inside: avoid; }
+      .timeline li { padding: 5px 0; break-inside: avoid; }
+      .tags li { border: 1px solid var(--line); padding: 1px 8px; }
+      #contact .btn { border: 0; padding: 0; margin-right: 14px; color: var(--text); background: none; }
+      #contact .btn.primary { color: var(--text); }
+      #contact a[href^="http"]::after { content: " (" attr(href) ")"; font-weight: 400; color: var(--muted); }
     }
   </style>
 </head>
