@@ -36,7 +36,6 @@
     "jobTitle": "Senior Software Engineer",
     "worksFor": { "@type": "Organization", "name": "Pixelogic Media" },
     "address": { "@type": "PostalAddress", "addressLocality": "6th of October City", "addressRegion": "Giza", "addressCountry": "EG" },
-    "email": "mailto:ahmed@mohsen.online",
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Higher Institute of Engineering, 6th of October City" },
     "knowsAbout": ["Java", "Spring Boot", "Microservices", "REST APIs", "AWS", "Amazon SQS", "Apache Kafka", "Angular", "React"],
     "knowsLanguage": ["ar", "en"],
@@ -46,6 +45,7 @@
   <script>
     try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
+  <noscript><style>.actions .js-email { display: none; }</style></noscript>
   <style>
     :root {
       --bg: #f7f5f0;
@@ -335,7 +335,8 @@
       <h2>Contact</h2>
       <p>The best way to reach me is by email or on LinkedIn.</p>
       <div class="actions">
-        <a class="btn primary" href="mailto:ahmed@mohsen.online">ahmed@mohsen.online</a>
+        <a class="btn primary js-email" data-user="ahmed" data-domain="mohsen.online" href="#contact">Email me</a>
+        <noscript><span class="btn">ahmed [at] mohsen [dot] online</span></noscript>
         <a class="btn" href="https://www.linkedin.com/in/ahmed-mohsen92/">LinkedIn</a>
         <a class="btn" href="https://github.com/mohsen92">GitHub</a>
         <a class="btn cv-link" href="/assets/Ahmed-Mohsen-CV.pdf" download>Download CV (PDF)</a>
@@ -349,6 +350,13 @@
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    // The address is assembled here so it never appears whole in the HTML for scrapers.
+    document.querySelectorAll('.js-email').forEach(function (a) {
+      var addr = a.dataset.user + '@' + a.dataset.domain;
+      a.href = 'mailto:' + addr;
+      a.textContent = addr;
+    });
 
     (function () {
       var root = document.documentElement;
