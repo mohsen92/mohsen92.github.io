@@ -82,53 +82,24 @@
     }
     p { margin: 0 0 16px; }
 
-    .tags { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
-    .tags li {
-      background: var(--accent-soft); color: var(--text);
-      padding: 5px 12px; border-radius: 999px; font-size: 14px;
-    }
-
-    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
-    .card {
-      background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
-      padding: 20px; text-decoration: none; color: var(--text);
-      transition: border-color .15s, transform .15s;
-    }
-    a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
-    .card h3 { margin: 0 0 6px; font-size: 17px; }
-    .card p { margin: 0; color: var(--muted); font-size: 15px; }
-
-    .timeline { list-style: none; margin: 0; padding: 0; }
-    .timeline li { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 12px 0; }
-    .timeline .when { color: var(--muted); font-size: 15px; font-variant-numeric: tabular-nums; }
-    .timeline strong { display: block; }
-    .timeline span { color: var(--muted); font-size: 15px; }
-
     footer { padding: 40px 0 56px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 
     @media (max-width: 560px) {
       nav ul { gap: 14px; }
-      nav ul li:nth-child(n+3) { display: none; }
       header.hero { padding-top: 56px; }
-      .timeline li { grid-template-columns: 1fr; gap: 2px; }
     }
   </style>
 </head>
 <body>
   <!--
-    EDIT ME: Everything in this file is placeholder copy. Replace the text in
-    each section (role, bio, skills, projects, experience, contact links)
-    with your own details. No build step — just edit and push to main.
+    To add more later (about, skills, projects, experience), put new <section>
+    blocks inside <main> and a matching link in <nav>.
   -->
 
   <nav>
     <div class="wrap">
       <a class="brand" href="#top">Mohsen</a>
       <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#experience">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
@@ -144,59 +115,6 @@
         <a class="btn" href="https://github.com/mohsen92">GitHub</a>
       </div>
     </header>
-
-    <section id="about">
-      <h2>About</h2>
-      <p>Write a short introduction here: who you are, what you do, and what you care about. Two or three sentences is plenty.</p>
-      <p>Add a second paragraph with a bit more colour — where you're based, what you're working on right now, or what you do when you're not at a keyboard.</p>
-    </section>
-
-    <section id="skills">
-      <h2>Skills</h2>
-      <ul class="tags">
-        <li>HTML &amp; CSS</li>
-        <li>JavaScript</li>
-        <li>Git &amp; GitHub</li>
-        <li>Problem solving</li>
-        <li>Add your own</li>
-      </ul>
-    </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="cards">
-        <a class="card" href="https://github.com/mohsen92/mohsen92.github.io">
-          <h3>This website</h3>
-          <p>A hand-written static page hosted on GitHub Pages.</p>
-        </a>
-        <a class="card" href="https://github.com/mohsen92">
-          <h3>Project name</h3>
-          <p>One line on what it does and why it's interesting.</p>
-        </a>
-        <a class="card" href="https://github.com/mohsen92">
-          <h3>Project name</h3>
-          <p>One line on what it does and why it's interesting.</p>
-        </a>
-      </div>
-    </section>
-
-    <section id="experience">
-      <h2>Experience</h2>
-      <ul class="timeline">
-        <li>
-          <div class="when">20XX — now</div>
-          <div><strong>Role, Company</strong><span>What you do there in a sentence.</span></div>
-        </li>
-        <li>
-          <div class="when">20XX — 20XX</div>
-          <div><strong>Role, Company</strong><span>What you did there in a sentence.</span></div>
-        </li>
-        <li>
-          <div class="when">20XX</div>
-          <div><strong>Degree, School</strong><span>Field of study.</span></div>
-        </li>
-      </ul>
-    </section>
 
     <section id="contact">
       <h2>Contact</h2>
